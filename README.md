@@ -1,4 +1,4 @@
-# 🦗 Grilo Solar — Simulador de Som por Álgebra Booleana
+# Grilo Solar — Simulador de Som por Álgebra Booleana
 
 Simulação do som de um grilo produzido por síntese eletrônica, baseada na obra **Grilo Solar n4** (2024) de Paulo Nenflidio e no caderno de atividades da **Escola Fundação Itaú**.
 
